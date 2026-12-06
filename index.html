@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 22. Detector de movimiento. Descripción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 22. Detector de movimiento. Descripción</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html">Práctica 22 (Detector de movimiento)</a></li>
+            <li><a href="rubrica_22.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_22.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_22.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>22.- Encendido automático de un punto de luz mediante detector de movimiento con interruptor de servicio</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Descripción de la práctica</h3>
+            <p>En un pasillo, un garaje o la entrada de una vivienda se desea que un <strong>punto de luz (L1)</strong> se <strong>encienda automáticamente al detectar el paso de una persona</strong> y se apague solo transcurrido un tiempo. Para ello se instala un <strong>detector de movimiento</strong> (sensor de infrarrojos pasivo, PIR) precedido de un <strong>interruptor I</strong> que permite dejarlo fuera de servicio. El circuito está protegido por un <strong>interruptor magnetotérmico bipolar C10</strong> en la caja de distribución.
+Como técnico/a en formación, deberás interpretar el plano, ejecutar la canalización, montar la protección, cablear el interruptor, el detector y la lámpara, ajustar el tiempo y el nivel de luz, verificar el circuito, realizar las medidas eléctricas y comprobar su funcionamiento.</p>
+
+            <h3 class="section-header">2. Requisitos funcionales</h3>
+            <p><strong>2.1.- Alimentación y protección:</strong> El circuito se alimenta a 230 V / 50 Hz a través del magnetotérmico bipolar C10 de la caja de distribución.</p>
+            <p><strong>2.2.- Interruptor I:</strong> Corta la <strong>fase</strong> que alimenta el detector. Con I abierto, el detector queda sin tensión y la lámpara apagada.</p>
+            <p><strong>2.3.- Detector de movimiento:</strong> Se alimenta por sus bornes <strong>L</strong> (fase desde I) y <strong>N</strong>, y se conecta a tierra (⏚). Cuando detecta movimiento, su contacto interno une <strong>L</strong> con la salida <strong>L'</strong> (↓, hacia la lámpara).</p>
+            <p><strong>2.4.- Lámpara L1:</strong> Se conecta entre la salida <strong>L'</strong> del detector y el <strong>neutro</strong>.</p>
+            <p><strong>2.5.- Ajustes:</strong> <strong>TIME</strong> (tiempo que permanece encendida desde la última detección), <strong>LUX</strong> (nivel de luz por debajo del cual actúa: así no enciende de día) y, en algunos modelos, <strong>SENS</strong> (sensibilidad o alcance). Cada nueva detección durante el encendido <strong>reinicia el tiempo</strong>.</p>
+            <div class="aviso">Consulta la hoja técnica del detector: el rotulado de los bornes, los rangos de ajuste, el ángulo y el alcance de detección y la potencia máxima dependen del modelo.</div>
+
+            <h3 class="section-header">3. Material suministrado / recursos</h3>
+            <ul>
+                <li>Panel didáctico de montaje.</li>
+                <li>1 caja de distribución con carril DIN e interruptor magnetotérmico bipolar C10.</li>
+                <li>1 caja de mecanismo con interruptor unipolar (I).</li>
+                <li>1 detector de movimiento de superficie (bornes L, N, ⏚ y salida L').</li>
+                <li>1 caja de registro con portalámparas y lámpara (L1).</li>
+                <li>Tubo de PVC de 16 mm, curvas y grapas.</li>
+                <li>Conductores H07V-K de 1,5 mm² en colores normalizados.</li>
+                <li>Herramientas aisladas, pelacables, destornillador plano para bornes DIN, polímetro, cronómetro.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Justificación</h3>
+            <p>Los detectores de movimiento se usan en zonas de paso (pasillos, escaleras, garajes, aseos, entradas y jardines) para encender la luz solo cuando hay alguien, con un importante <strong>ahorro energético</strong> y mayor comodidad y seguridad. Esta práctica permite comprender:</p>
+            <ul class="list-indented">
+                <li>El funcionamiento de un <strong>sensor de infrarrojos pasivo (PIR)</strong>, que detecta el calor que emiten las personas en movimiento.</li>
+                <li>Los ajustes de <strong>tiempo</strong>, <strong>nivel de luz</strong> y <strong>sensibilidad</strong>.</li>
+                <li>La función del magnetotérmico, del interruptor de servicio y la correcta ubicación del detector.</li>
+                <li>La comparación con el minutero (Práctica 16) y el crepuscular (Práctica 19).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Contexto</h3>
+            <table>
+                <thead><tr><th>Aspecto</th><th>Detalle</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Público Objetivo</strong></td><td>1.º CFGM Instalaciones Eléctricas y Automáticas.</td></tr>
+                    <tr><td><strong>Módulo Profesional</strong></td><td>0235. Instalaciones eléctricas interiores.</td></tr>
+                    <tr><td><strong>Duración Estimada</strong></td><td>6–8 horas (teoría + montaje + ajuste, verificación y medidas).</td></tr>
+                    <tr><td><strong>Espacio y Recursos</strong></td><td>Aula-taller con paneles de montaje, detectores de movimiento, magnetotérmicos y polímetros.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Resultado de Aprendizaje y Criterios de Evaluación</h3>
+            <p><strong>RA1.</strong> Monta la instalación eléctrica de un local de vivienda, analizando el funcionamiento de sus elementos y aplicando la normativa.</p>
+            <table>
+                <thead><tr><th>Código</th><th>Criterio de Evaluación (CE)</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>CE 1.1</strong></td><td>Realiza las medidas eléctricas del circuito (resistencia, tensión e intensidad).</td></tr>
+                    <tr><td><strong>CE 1.4</strong></td><td>Monta los circuitos y comprueba su correcto funcionamiento.</td></tr>
+                    <tr><td><strong>CE 1.5</strong></td><td>Ejecuta las canalizaciones, cajas de registro y cajas de mecanismos con calidad.</td></tr>
+                    <tr><td><strong>CE 1.9</strong></td><td>Verifica el circuito midiendo la resistencia al accionar los mecanismos (abierto y cerrado).</td></tr>
+                </tbody>
+            </table>
+            <p>Referencia curricular: <a href="https://www.juntadeandalucia.es/boja/2009/164/1" target="_blank" rel="noopener noreferrer">Orden de 7 de julio de 2009 (BOJA) ↗</a>. Adaptar a la programación del departamento y a la normativa vigente.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Metodología y Métodos de Enseñanza</h3>
+            <p><strong>Metodología:</strong> Activa, práctica y competencial, basada en Aprendizaje Basado en Retos: interpretar, montar, ajustar, verificar y medir.</p>
+            <ul class="list-indented">
+                <li>Demostración guiada del detector: bornes, zona de detección y potenciómetros TIME, LUX y SENS.</li>
+                <li>Trabajo manipulativo (carril DIN, canalización, cableado del interruptor, detector y lámpara).</li>
+                <li>Simulación interactiva de la detección, el tiempo de encendido y el nivel de luz.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">8. Actividades de Aprendizaje</h3>
+            <table>
+                <thead><tr><th>Fase</th><th>Actividad</th><th>CE</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Teoría</strong> (60 min)</td><td>Detector de movimiento PIR: funcionamiento, zona de detección, ajustes; aplicaciones. Lectura del esquema eléctrico y de montaje.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Canalización</strong> (60 min)</td><td>Caja de distribución, caja del interruptor, detector y punto de luz; tubos y curvas.</td><td>CE 1.5</td></tr>
+                    <tr><td><strong>Cableado y conexión</strong> (90 min)</td><td>Montaje del magnetotérmico y conexión del interruptor, el detector y la lámpara <strong>sin tensión</strong>.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Verificación</strong> (45 min)</td><td>Interruptor I abierto y cerrado; continuidad de la lámpara y del conductor de protección.</td><td>CE 1.9</td></tr>
+                    <tr><td><strong>Ajuste, prueba y medidas</strong> (60 min)</td><td>Revisión del docente, puesta en tensión, ajuste de TIME y LUX, prueba pasando por delante del detector, medida del tiempo de encendido, tensión e intensidad.</td><td>CE 1.1, 1.4</td></tr>
+                    <tr><td><strong>Final</strong> (30 min)</td><td>Registro de medidas y grabación del vídeo del montaje.</td><td>CE 1.1, 1.4</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">9. Agrupamientos</h3>
+            <ul class="list-indented">
+                <li><strong>Individual:</strong> Hoja de registro de medidas.</li>
+                <li><strong>Parejas:</strong> Montaje físico (fomenta la cooperación y la revisión mutua).</li>
+                <li><strong>Gran Grupo:</strong> Ubicación correcta del detector y comparación con minutero y crepuscular.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">10. Atención a la Diversidad e Inclusión</h3>
+            <ul class="list-indented">
+                <li>Uso de <strong>material visual ampliado</strong> y esquemas en colores.</li>
+                <li>Uso de la <strong>simulación interactiva</strong> para el alumnado con dificultades motrices.</li>
+                <li><strong>Andamiaje progresivo</strong>:
+                    <ul>
+                        <li>Nivel Básico: Montaje y prueba pasando por delante del detector.</li>
+                        <li>Nivel Avanzado: Medir el tiempo real de encendido para varias posiciones de TIME y dibujar la zona de detección del aparato en el aula.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">11. Evaluación</h3>
+            <h4>Criterios de Evaluación:</h4>
+            <ol>
+                <li>Funcionamiento del circuito (CE 1.4).</li>
+                <li>Calidad de las canalizaciones (CE 1.5).</li>
+                <li>Verificación del circuito con el polímetro (CE 1.9).</li>
+                <li>Medidas eléctricas: resistencia, tensión e intensidad (CE 1.1).</li>
+            </ol>
+            <h4>Instrumentos / Técnicas:</h4>
+            <ul class="list-indented">
+                <li>Rúbrica de desempeño práctico.</li>
+                <li>Lista de cotejo (checklist) para el montaje.</li>
+                <li>Hoja de registro de medidas.</li>
+                <li>Observación directa del trabajo en el taller.</li>
+                <li>Autoevaluación: ¿por qué no se enciende de día aunque pases por delante? ¿Qué diferencia hay con un minutero?</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">12. Recursos y Materiales</h3>
+            <ul class="list-indented">
+                <li><strong>Hardware:</strong> Panel didáctico, caja de distribución con carril DIN, magnetotérmico bipolar C10, interruptor unipolar, detector de movimiento, punto de luz, tubo PVC, conductores H07V-K 1,5 mm², polímetro, cronómetro.</li>
+                <li><strong>Software:</strong> Simulación interactiva de la práctica.</li>
+                <li><strong>Documentación:</strong> Esquema eléctrico y de montaje, hoja técnica del detector, REBT, ITC-BT-19, ITC-BT-21 e ITC-BT-25.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">13. Seguridad y Normativa</h3>
+            <ul class="list-indented">
+                <li>Montaje, modificaciones y medidas de resistencia <strong>siempre sin tensión</strong>, con el magnetotérmico en <strong>0</strong>.</li>
+                <li>Aplicación de las <strong>cinco reglas de oro</strong> antes de cualquier manipulación.</li>
+                <li>Prohibido energizar el panel sin la <strong>revisión del docente</strong>.</li>
+                <li>Aunque la lámpara esté apagada, el detector puede <strong>encenderla en cualquier momento</strong> al detectar movimiento (incluso tu propia mano al trabajar): abrir I y el magnetotérmico antes de manipular.</li>
+                <li>No superar la <strong>potencia máxima</strong> del detector; con lámparas LED o fluorescentes, respetar el valor que indica el fabricante para esas cargas.</li>
+                <li>Normativa: REBT, ITC-BT-19 (colores), ITC-BT-21 (tubos) e ITC-BT-25 (circuitos de vivienda).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">14. Entregables</h3>
+            <h4>Obligatorio</h4>
+            <ul class="list-indented">
+                <li>Realiza el <strong>vídeo del montaje</strong> en el taller (3–5 min), mostrando el encendido al pasar por delante del detector, el apagado tras el tiempo ajustado, el reinicio del tiempo y el efecto del interruptor I.</li>
+                <li>Entrega la <strong>hoja de registro de medidas</strong> (incluido el tiempo de encendido medido).</li>
+            </ul>
+            <h4>Mejora del circuito (trabajo adicional)</h4>
+            <ol>
+                <li>Dibujar el esquema con <strong>dos detectores en paralelo</strong> que gobiernan la misma lámpara (pasillo con dos entradas).</li>
+                <li>Comparar el consumo anual de una luz de garaje con interruptor convencional y con detector de movimiento.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>

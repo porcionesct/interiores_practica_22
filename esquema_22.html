@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 22. Detector de movimiento. Esquema y montaje</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 22. Detector de movimiento. Esquema y montaje</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 22 (Detector de movimiento)</a></li>
+            <li><a href="rubrica_22.html">Rúbrica evaluación</a></li>
+            <li class="active"><a href="esquema_22.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_22.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>22.- Detector de movimiento: esquema y montaje</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Esquema eléctrico</h3>
+            <p>La fase pasa por el <strong>interruptor I</strong> y alimenta el <strong>detector de movimiento</strong> (bornes L y N). Cuando detecta movimiento (y la luz ambiente está por debajo del nivel ajustado), su contacto une <strong>L</strong> con <strong>L'</strong> y la <strong>lámpara L1</strong>, conectada entre L' y el neutro, se enciende durante el tiempo ajustado.</p>
+            <div class="automata-image">
+            <svg viewBox="0 0 440 260" style="width:100%;max-width:560px;background:#fff;border:1px solid #ccc;border-radius:6px" role="img" aria-label="Esquema de detector de movimiento con interruptor de servicio">
+                <circle cx="60" cy="125" r="22" fill="#fff" stroke="#607586" stroke-width="2"/>
+                <path d="M48 125 q6 -10 12 0 q6 10 12 0" fill="none" stroke="#607586" stroke-width="2"/>
+                <text x="92" y="120" font-size="11" fill="#607586">230 V</text><text x="92" y="134" font-size="11" fill="#607586">50 Hz</text>
+                <path d="M60 103 V30 H360 V70" fill="none" stroke="#0284c7" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M260 30 V105" stroke="#0284c7" stroke-width="3"/><circle cx="260" cy="30" r="3.5" fill="#0284c7"/>
+                <text x="42" y="98" font-size="12" font-weight="700" fill="#0284c7">N</text>
+                <path d="M60 147 V225 H140" fill="none" stroke="#d97706" stroke-width="4" stroke-linejoin="round"/>
+                <text x="42" y="160" font-size="12" font-weight="700" fill="#b45309">F</text>
+                <circle cx="140" cy="225" r="3.5" fill="#d97706"/><circle cx="180" cy="225" r="3.5" fill="#d97706"/>
+                <path d="M140 225 L176 207" stroke="#d97706" stroke-width="3"/>
+                <text x="160" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#81540a">I</text>
+                <path d="M180 225 H260 V165" fill="none" stroke="#d97706" stroke-width="4" stroke-linejoin="round"/>
+                <rect x="235" y="105" width="50" height="60" rx="3" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+                <path d="M250 120 V150 H256 Q262 135 256 120 Z" fill="#1f2937"/>
+                <path d="M266 124 Q271 135 266 146 M272 120 Q279 135 272 150" fill="none" stroke="#6d28d9" stroke-width="2"/>
+                <text x="228" y="100" text-anchor="end" font-size="10" fill="#6d28d9" font-weight="700">detector de movimiento</text>
+                <text x="268" y="180" font-size="9" fill="#6d28d9">L</text><text x="268" y="102" font-size="9" fill="#6d28d9">N</text>
+                <path d="M260 190 H360 V160" fill="none" stroke="#d97706" stroke-width="3"/><circle cx="260" cy="190" r="3.5" fill="#d97706"/>
+                <circle cx="360" cy="160" r="3.5" fill="#d97706"/><circle cx="360" cy="130" r="3.5" fill="#c2410c"/>
+                <path d="M360 160 L346 134" stroke="#d97706" stroke-width="3"/>
+                <path d="M285 135 H350" stroke="#607586" stroke-width="1.5" stroke-dasharray="7 5"/>
+                <text x="372" y="134" font-size="10" fill="#c2410c" font-weight="700">L'</text>
+                <path d="M360 130 V102" stroke="#c2410c" stroke-width="3"/>
+                <circle cx="360" cy="86" r="16" fill="#fff" stroke="#81540a" stroke-width="2"/><path d="M349 75 L371 97 M371 75 L349 97" stroke="#81540a" stroke-width="2"/>
+                <text x="384" y="90" font-size="12" font-weight="700" fill="#81540a">L1</text>
+            </svg>
+            </div>
+            <div class="aviso">Representación didáctica basada en el esquema del plano. No se dibujan el magnetotérmico ni el conductor de protección, que debe llegar al detector (borne ⏚) y al punto de luz.</div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Plano de montaje en el tablero</h3>
+            <p><strong>Plano de ejecución de la práctica.</strong> Incluye el esquema de montaje y el esquema eléctrico: caja de distribución con el magnetotérmico bipolar C10, la caja del interruptor I, el detector de movimiento a la derecha de la caja y el punto de luz L1. Haz clic sobre la imagen para ampliarla.</p>
+            <div class="automata-image">
+                <img id="myImg" class="plano-ancho" src="images_22/circuito_22.png" alt="Plano de montaje: detector de movimiento con interruptor de servicio y punto de luz" style="cursor: pointer;">
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Distribución en el panel</h3>
+            <p>Según el plano: la <strong>caja de distribución</strong> arriba, con el magnetotérmico en carril DIN; el <strong>detector de movimiento</strong> a su derecha; la caja del <strong>interruptor I</strong> abajo a la izquierda; y el <strong>punto de luz L1</strong> abajo a la derecha.</p>
+            <table>
+                <thead><tr><th>Tramo</th><th>Conductores</th><th>Función</th></tr></thead>
+                <tbody>
+                    <tr><td>Interior caja de distribución</td><td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#d97706"></span>Fase y <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#0284c7"></span>neutro a la entrada del magnetotérmico</td><td>Alimentación y protección del circuito.</td></tr>
+                    <tr><td>Caja de distribución → I (tubo)</td><td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#d97706"></span>Fase · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#d97706"></span>Retorno de I</td><td>El interruptor corta la fase del detector.</td></tr>
+                    <tr><td>Caja de distribución → detector (tubo)</td><td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#d97706"></span>Retorno de I (→ L) · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#0284c7"></span>Neutro (→ N) · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#16a34a"></span>Protección (→ ⏚) · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#c2410c"></span>Salida L'</td><td>Alimentan el detector y traen su salida a la caja.</td></tr>
+                    <tr><td>Caja de distribución → L1 (tubo)</td><td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#c2410c"></span>Salida L' · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#0284c7"></span>Neutro · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#16a34a"></span>Protección</td><td>Alimentan la lámpara.</td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9em;color:#666">En una instalación real, el detector se coloca a la altura que indica el fabricante (normalmente 2–3 m), de modo que las personas crucen su zona de detección, y lejos de radiadores, salidas de aire o luz solar directa, que provocan disparos falsos.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Funcionamiento</h3>
+            <table>
+                <thead><tr><th>Interruptor I</th><th>Luz ambiente</th><th>Movimiento</th><th>Contacto L-L'</th><th>Lámpara</th></tr></thead>
+                <tbody>
+                    <tr><td>Abierto</td><td>Cualquiera</td><td>Cualquiera</td><td>Sin tensión</td><td>Apagada</td></tr>
+                    <tr><td>Cerrado</td><td>Por encima de LUX (día)</td><td>Sí</td><td>Abierto</td><td>Apagada</td></tr>
+                    <tr><td>Cerrado</td><td>Por debajo de LUX</td><td>Sí</td><td>Cerrado</td><td>Encendida</td></tr>
+                    <tr><td>Cerrado</td><td>Por debajo de LUX</td><td>Nuevo movimiento</td><td>Sigue cerrado</td><td>El tiempo vuelve a empezar</td></tr>
+                    <tr><td>Cerrado</td><td>—</td><td>Sin movimiento durante TIME</td><td>Se abre</td><td>Se apaga</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Verificación y medidas eléctricas</h3>
+            <p><strong>Verificación (sin tensión, magnetotérmico en 0).</strong> Con el polímetro en resistencia:</p>
+            <ul>
+                <li>Interruptor I: abierto («OL») y cerrado (continuidad).</li>
+                <li>Salida L' - neutro (cables desconectados del detector): resistencia de la lámpara.</li>
+                <li>Continuidad del conductor de protección hasta el detector y el punto de luz.</li>
+                <li>No medir resistencias en bornes del detector (electrónica).</li>
+            </ul>
+            <p><strong>Medidas eléctricas (con tensión, autorizadas por el docente):</strong></p>
+            <table>
+                <thead><tr><th>Medida</th><th>Cómo se realiza</th><th>Valor orientativo</th></tr></thead>
+                <tbody>
+                    <tr><td>Tensión de alimentación del detector</td><td>Entre L y N del detector, con I cerrado / abierto.</td><td>≈ 230 V / 0 V</td></tr>
+                    <tr><td>Tensión en la lámpara</td><td>Entre L' y N, con y sin detección.</td><td>≈ 230 V / 0 V</td></tr>
+                    <tr><td>Intensidad</td><td>En serie con L' o con pinza amperimétrica.</td><td>I = P / 230</td></tr>
+                    <tr><td>Tiempo de encendido</td><td>Con cronómetro, desde la última detección hasta el apagado.</td><td>≈ tiempo ajustado en TIME</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Secuencia de montaje</h3>
+            <ol>
+                <li><strong>Interpretar:</strong> identifica los bornes L, N, ⏚ y L' del detector y sigue el esquema.</li>
+                <li><strong>Canalizar:</strong> fija las cajas y el detector; coloca los tubos.</li>
+                <li><strong>Montar sin tensión:</strong> magnetotérmico en carril DIN; fase a I; retorno a L del detector; neutro a N; protección a ⏚; L' a la lámpara; neutro y protección al punto de luz.</li>
+                <li><strong>Verificar:</strong> interruptor y lámpara con el polímetro.</li>
+                <li><strong>Ajustar, probar y medir:</strong> TIME al mínimo y LUX al máximo (actúa con cualquier luz); revisión del docente, puesta en tensión, prueba pasando por delante, medidas.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Lista de comprobación del montaje</h3>
+            <div class="checklist">
+                <label><input type="checkbox"> He interpretado el esquema eléctrico y el de montaje antes de montar.</label>
+                <label><input type="checkbox"> He fijado la caja de distribución, la caja del interruptor, el detector y el punto de luz con linealidad.</label>
+                <label><input type="checkbox"> He colocado los tubos, las curvas y las grapas correctamente.</label>
+                <label><input type="checkbox"> He montado el magnetotérmico bipolar en el carril DIN.</label>
+                <label><input type="checkbox"> He realizado el montaje con el circuito sin tensión.</label>
+                <label><input type="checkbox"> He conectado la fase de salida del magnetotérmico al interruptor I.</label>
+                <label><input type="checkbox"> He conectado el retorno de I al borne L del detector.</label>
+                <label><input type="checkbox"> He conectado el neutro al borne N y la protección al borne ⏚ del detector.</label>
+                <label><input type="checkbox"> He conectado la salida L' del detector a la lámpara, y el neutro y la protección a la lámpara.</label>
+                <label><input type="checkbox"> Ningún conductor queda sin aislante fuera de los bornes.</label>
+                <label><input type="checkbox"> He verificado con el polímetro el interruptor I abierto y cerrado y la lámpara.</label>
+                <label><input type="checkbox"> He orientado el detector hacia la zona de paso y lejos de fuentes de calor.</label>
+                <label><input type="checkbox"> He solicitado revisión docente antes de energizar.</label>
+                <label><input type="checkbox"> He ajustado TIME y LUX, comprobado el funcionamiento y registrado las medidas.</label>
+            </div>
+            <p id="checkcount" style="color:#666;font-size:0.9em">0 de 14 tareas completadas</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+  <div id="caption"></div>
+</div>
+<script>
+var modal = document.getElementById("myModal");
+var img = document.getElementById("myImg");
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){ modal.style.display = "block"; modalImg.src = this.src; captionText.innerHTML = this.alt; }
+document.getElementsByClassName("close")[0].onclick = function(){ modal.style.display = "none"; }
+window.onclick = function(event){ if (event.target == modal) { modal.style.display = "none"; } }
+var checks = document.querySelectorAll('.checklist input');
+checks.forEach(function(c){
+  c.addEventListener('change', function(){
+    var n = document.querySelectorAll('.checklist input:checked').length;
+    document.getElementById('checkcount').textContent = n + ' de ' + checks.length + ' tareas completadas';
+  });
+});
+</script>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>

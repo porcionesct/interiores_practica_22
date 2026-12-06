@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 22. Detector de movimiento. Simulación</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 22. Detector de movimiento. Simulación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 22 (Detector de movimiento)</a></li>
+            <li><a href="rubrica_22.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_22.html">Esquema y montaje</a></li>
+            <li class="active"><a href="simulacion_22.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>22.- Detector de movimiento: simulación</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Prueba interactiva</h3>
+            <p>Cierra el interruptor I y pulsa <strong>«Pasa una persona»</strong>. Si la luz ambiente está por debajo del nivel <strong>LUX</strong>, la lámpara se enciende y se apaga cuando pasa el tiempo <strong>TIME</strong> sin nuevas detecciones (en la simulación, cada minuto ajustado dura 1 segundo). No sustituye a la prueba en el taller.</p>
+            <div class="simboard">
+                <svg viewBox="0 0 440 180" role="img" aria-label="Modelo interactivo de detector de movimiento">
+                    <rect id="fondo" x="10" y="10" width="420" height="160" rx="8" fill="#1e293b"/>
+                    <rect x="30" y="150" width="380" height="8" fill="#475569"/>
+                    <rect x="60" y="22" width="40" height="22" rx="4" fill="#f8fafc" stroke="#94a3b8"/>
+                    <path d="M70 44 Q80 54 90 44 Z" fill="#334155"/>
+                    <path id="cono" d="M80 50 L30 150 L230 150 Z" fill="#a78bfa" opacity="0.12"/>
+                    <text x="80" y="18" text-anchor="middle" fill="#e2e8f0" font-size="9">detector</text>
+                    <g id="persona" transform="translate(-60,0)">
+                      <circle cx="0" cy="104" r="7" fill="#fbbf24"/>
+                      <path d="M0 111 V132 M0 117 L-9 126 M0 117 L9 126 M0 132 L-7 148 M0 132 L7 148" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    </g>
+                    <circle id="halo" cx="340" cy="45" r="44" fill="#fde047" opacity="0"/>
+                    <circle id="lamp" cx="340" cy="45" r="16" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <text x="340" y="50" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="700">L1</text>
+                    <rect x="260" y="85" width="160" height="58" rx="6" fill="#0f172a" opacity="0.8"/>
+                    <text x="270" y="103" fill="#e2e8f0" font-size="11">Contacto L-L': <tspan id="ct" font-weight="700">--</tspan></text>
+                    <text x="270" y="121" fill="#e2e8f0" font-size="11">Tiempo restante: <tspan id="tr" font-weight="700">--</tspan></text>
+                    <text x="270" y="137" fill="#e2e8f0" font-size="10" id="lx"></text>
+                </svg>
+                <div id="simstate" style="font-weight:bold;margin:8px"></div>
+                <div id="simdet" style="font-size:0.9em;margin-bottom:8px;color:#d1e5ef;min-height:1.2em"></div>
+                <label style="color:#e2e8f0">Luz ambiente: <input type="range" id="luz" min="0" max="300" value="20"> <span id="vluz">20 lux</span></label><br>
+                <label style="color:#e2e8f0">LUX (nivel de actuación): <input type="range" id="lux" min="5" max="300" value="50"> <span id="vlux">50 lux</span></label><br>
+                <label style="color:#e2e8f0">TIME: <input type="range" id="time" min="1" max="12" value="5"> <span id="vtime">5 min</span></label><br>
+                <button id="bI">Cerrar I</button>
+                <button id="bP">Pasa una persona</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Observaciones en el taller</h3>
+            <ol>
+                <li>Con TIME al mínimo y LUX al máximo, pasa por delante del detector y mide con el cronómetro el tiempo de encendido.</li>
+                <li>Vuelve a pasar antes de que se apague y comprueba que el tiempo se reinicia.</li>
+                <li>Gira LUX al mínimo con el aula iluminada: comprueba que ya no enciende al detectar.</li>
+                <li>Abre I y comprueba que la lámpara no enciende aunque haya movimiento.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Averías frecuentes</h3>
+            <table>
+                <thead><tr><th>Síntoma</th><th>Causa probable</th></tr></thead>
+                <tbody>
+                    <tr><td>No enciende nunca</td><td>I abierto, magnetotérmico desconectado, falta neutro en el detector, L' sin conectar o LUX demasiado bajo para la luz del aula.</td></tr>
+                    <tr><td>Siempre encendida</td><td>Lámpara conectada a la fase en vez de a L', movimiento continuo en la zona o fuente de calor cercana.</td></tr>
+                    <tr><td>Se apaga aunque haya gente</td><td>TIME demasiado corto o personas fuera de la zona de detección (sin movimiento apreciable).</td></tr>
+                    <tr><td>Se enciende sola</td><td>Corrientes de aire caliente, radiadores, luz solar o mascotas dentro de la zona de detección.</td></tr>
+                    <tr><td>Salta el magnetotérmico</td><td>Cortocircuito por error de conexión entre fase y neutro (por ejemplo, L' unido al neutro).</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Guion recomendado para el vídeo</h3>
+            <ol>
+                <li>Presentación del reto y del detector de movimiento (bornes y ajustes).</li>
+                <li>Canalización y conductores de cada tramo.</li>
+                <li>Cableado del magnetotérmico, el interruptor, el detector y la lámpara.</li>
+                <li>Verificación con el polímetro sin tensión.</li>
+                <li>Prueba autorizada: detección, apagado temporizado, reinicio del tiempo, efecto de I; medidas.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<script>
+var iOn = false, resto = 0, timer = null, anim = null;
+function $(id){ return document.getElementById(id); }
+function draw(){
+  var luz = +$('luz').value, lux = +$('lux').value, on = iOn && resto > 0;
+  $('vluz').textContent = luz + ' lux'; $('vlux').textContent = lux + ' lux'; $('vtime').textContent = $('time').value + ' min';
+  var f = Math.min(1, luz / 250);
+  $('fondo').setAttribute('fill', 'hsl(215,' + (25 + 40 * f) + '%,' + (12 + 45 * f) + '%)');
+  $('lamp').setAttribute('fill', on ? '#fde047' : '#334e68');
+  $('halo').setAttribute('opacity', on ? 0.5 : 0);
+  $('cono').setAttribute('opacity', iOn ? 0.25 : 0.06);
+  $('ct').textContent = !iOn ? 'sin tensión' : (on ? 'cerrado' : 'abierto');
+  $('tr').textContent = on ? resto + ' s' : '--';
+  $('lx').textContent = luz + ' lux ' + (luz < lux ? '<' : '≥') + ' LUX ' + lux + (luz < lux ? ' · activo' : ' · inactivo');
+  $('simstate').textContent = on ? 'LÁMPARA ENCENDIDA' : 'LÁMPARA APAGADA';
+  if (!iOn) $('simdet').textContent = 'Interruptor I abierto: el detector no tiene tensión.';
+  $('bI').textContent = iOn ? 'Abrir I' : 'Cerrar I'; $('bI').classList.toggle('on', iOn);
+}
+function tick(){ resto--; if (resto <= 0) { resto = 0; clearInterval(timer); timer = null; $('simdet').textContent = 'Ha pasado el tiempo sin movimiento: el contacto se abre.'; } draw(); }
+function detectar(){
+  if (!iOn) { $('simdet').textContent = 'Interruptor I abierto: el detector no tiene tensión.'; return; }
+  var luz = +$('luz').value, lux = +$('lux').value;
+  if (resto > 0) { resto = +$('time').value; $('simdet').textContent = 'Nuevo movimiento: el tiempo vuelve a empezar.'; }
+  else if (luz < lux) { resto = +$('time').value; $('simdet').textContent = 'Movimiento detectado con poca luz: contacto L-L\' cerrado.'; }
+  else { $('simdet').textContent = 'Movimiento detectado, pero hay luz suficiente: no enciende.'; }
+  if (resto > 0 && !timer) timer = setInterval(tick, 1000);
+  draw();
+}
+$('bP').addEventListener('click', function(){
+  if (anim) return;
+  var x = -20; anim = setInterval(function(){
+    x += 6; $('persona').setAttribute('transform', 'translate(' + x + ',0)');
+    if (x >= 120 && x < 126) detectar();
+    if (x > 460) { clearInterval(anim); anim = null; $('persona').setAttribute('transform', 'translate(-60,0)'); }
+  }, 30);
+});
+$('bI').addEventListener('click', function(){ iOn = !iOn; if (!iOn) { resto = 0; clearInterval(timer); timer = null; } else $('simdet').textContent = 'Detector alimentado: esperando movimiento.'; draw(); });
+['luz', 'lux', 'time'].forEach(function(id){ $(id).addEventListener('input', draw); });
+draw();
+</script>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>

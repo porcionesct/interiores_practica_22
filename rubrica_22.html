@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rúbrica de Evaluación Práctica 22 (Detector de movimiento)</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <style>
+        .level-4 { background-color: #d4edda; }
+        .level-3 { background-color: #d6e9fb; }
+        .level-2 { background-color: #fff3cd; }
+        .level-1 { background-color: #f8d7da; }
+        .rubric-table th, .rubric-table td { width: 20%; }
+        .etiqueta { display: inline-block; font-size: 0.75em; font-weight: bold; padding: 2px 8px; margin: 4px 4px 0 0; border-radius: 10px; border: 1px solid; }
+        .etiqueta-peso { color: #6f42c1; border-color: #6f42c1; background: #f3eefc; }
+        .etiqueta-ce   { color: #004a99; border-color: #004a99; background: #eef4fb; }
+        .etiqueta-ra   { color: #1e7e34; border-color: #1e7e34; background: #eaf6ec; }
+        .puntos { display: block; font-size: 1.4em; font-weight: bold; margin-bottom: 4px; }
+        .level-4 .puntos { color: #1e7e34; }
+        .level-3 .puntos { color: #0059b3; }
+        .level-2 .puntos { color: #b8860b; }
+        .level-1 .puntos { color: #c82333; }
+        .weight-table th:nth-child(n+2), .weight-table td:nth-child(n+2) { text-align: center; }
+        .calc select { padding: 6px; border-radius: 4px; border: 1px solid #ccc; }
+        .nota { font-size: 1.6em; font-weight: bold; color: #004a99; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 22. Detector de movimiento. Rúbrica de Evaluación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 22 (Detector de movimiento)</a></li>
+            <li class="active"><a href="rubrica_22.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_22.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_22.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>Rúbrica de Evaluación Práctica 22: Detector de movimiento</h2>
+        <p>UD.1 · Prácticas de taller 11–14 (Práctica nº 22). Esta rúbrica evalúa el funcionamiento del circuito, la ejecución de las canalizaciones, la verificación del circuito y las medidas eléctricas.</p>
+
+        <div class="section">
+            <h3 class="section-header">1. Criterios y Niveles de Logro</h3>
+            <table class="rubric-table">
+                <thead>
+                    <tr><th>Criterio de evaluación</th><th>Excelente (10)</th><th>Avanzado (7)</th><th>Adecuado (4)</th><th>Iniciado (1)</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <strong>1. Funcionamiento</strong><br>
+                            <span class="etiqueta etiqueta-peso">25%</span>
+                            <span class="etiqueta etiqueta-ce">CE: 1.4</span>
+                            <span class="etiqueta etiqueta-ra">RA: RA1</span>
+                        </td>
+                        <td class="level-4"><span class="puntos">10</span>Funciona el circuito realizado, utiliza los esquemas para realizar los montajes, trabaja de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-3"><span class="puntos">7</span>Suele funcionar el circuito realizado, utiliza los esquemas para realizar los montajes y suele trabajar de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-2"><span class="puntos">4</span>A veces funciona el circuito realizado, no utiliza los esquemas para realizar los montajes y no trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                        <td class="level-1"><span class="puntos">1</span>No suele funcionar el circuito realizado, no utiliza los esquemas para realizar los montajes, no trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>2. Canalizaciones</strong><br>
+                            <span class="etiqueta etiqueta-peso">25%</span>
+                            <span class="etiqueta etiqueta-ce">CE: 1.5</span>
+                            <span class="etiqueta etiqueta-ra">RA: RA1</span>
+                        </td>
+                        <td class="level-4"><span class="puntos">10</span>Las canalizaciones mantienen la linealidad. Las cajas de derivación y cajas de mecanismos están bien colocadas. Las curvas son perfectas. Las grapas están bien colocadas. Trabaja de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-3"><span class="puntos">7</span>Las canalizaciones suelen mantener la linealidad. Las cajas de derivación y cajas de mecanismos están bien colocadas. Las curvas son perfectas. Las grapas están bien colocadas. Suele trabajar de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-2"><span class="puntos">4</span>A veces las canalizaciones mantienen la linealidad. Las cajas de derivación y cajas de mecanismos están bien colocadas. Las curvas no son perfectas. Las grapas están bien colocadas. No trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                        <td class="level-1"><span class="puntos">1</span>Las canalizaciones no mantienen la linealidad. Las cajas de derivación y cajas de mecanismos no están bien colocadas. Las curvas no son perfectas. Las grapas no están bien colocadas. No trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>3. Verificación</strong><br>
+                            <span class="etiqueta etiqueta-peso">25%</span>
+                            <span class="etiqueta etiqueta-ce">CE: 1.9</span>
+                            <span class="etiqueta etiqueta-ra">RA: RA1</span>
+                        </td>
+                        <td class="level-4"><span class="puntos">10</span>Mide la resistencia del circuito accionando todos los interruptores y conmutadores, comprobando que al ser accionados cambia de valor (abierto y cerrado). Trabaja de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-3"><span class="puntos">7</span>Mide la resistencia del circuito accionando casi todos los interruptores y conmutadores, comprobando que al ser accionados cambia de valor (abierto y cerrado). Suele trabajar de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-2"><span class="puntos">4</span>Mide la resistencia del circuito accionando algunos interruptores y conmutadores, comprobando que al ser accionados cambia de valor (abierto y cerrado). No trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                        <td class="level-1"><span class="puntos">1</span>No mide la resistencia del circuito en interruptores y conmutadores ni comprueba que al ser accionados cambia de valor (abierto y cerrado). No trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>4. Medidas eléctricas</strong><br>
+                            <span class="etiqueta etiqueta-peso">25%</span>
+                            <span class="etiqueta etiqueta-ce">CE: 1.1</span>
+                            <span class="etiqueta etiqueta-ra">RA: RA1</span>
+                        </td>
+                        <td class="level-4"><span class="puntos">10</span>Mide la resistencia del circuito, el voltaje y la intensidad total, incluso la intensidad de cada lámpara. Trabaja de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-3"><span class="puntos">7</span>Mide la resistencia del circuito, el voltaje y la intensidad total. Suele trabajar de forma autónoma y cumple con el tiempo establecido.</td>
+                        <td class="level-2"><span class="puntos">4</span>Mide la resistencia del circuito y el voltaje. No trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                        <td class="level-1"><span class="puntos">1</span>No mide la resistencia del circuito, ni el voltaje. No trabaja de forma autónoma y no cumple con el tiempo establecido.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Ponderación y Cálculo de la Nota Final</h3>
+            <p>La nota final se calcula multiplicando la puntuación obtenida en cada criterio por su peso porcentual y sumando los resultados.</p>
+            <table class="weight-table">
+                <thead><tr><th>Criterio</th><th>CE</th><th>RA</th><th>Puntuación Máxima</th><th>Peso (%)</th></tr></thead>
+                <tbody>
+                    <tr><td>1. Funcionamiento</td><td>1.4</td><td>RA1</td><td>10</td><td>25%</td></tr>
+                    <tr><td>2. Canalizaciones</td><td>1.5</td><td>RA1</td><td>10</td><td>25%</td></tr>
+                    <tr><td>3. Verificación</td><td>1.9</td><td>RA1</td><td>10</td><td>25%</td></tr>
+                    <tr><td>4. Medidas eléctricas</td><td>1.1</td><td>RA1</td><td>10</td><td>25%</td></tr>
+                    <tr style="font-weight: bold;"><td>Total</td><td></td><td></td><td>10</td><td>100%</td></tr>
+                </tbody>
+            </table>
+            <h4>Fórmula de Cálculo:</h4>
+            <p><strong>Nota Final = (C1 × 0,25) + (C2 × 0,25) + (C3 × 0,25) + (C4 × 0,25)</strong></p>
+            <p>Donde C1, C2, C3 y C4 son las puntuaciones obtenidas (10, 7, 4 ó 1) en cada criterio.</p>
+            <p>Excelente = 10 pts · Avanzado = 7 pts · Adecuado = 4 pts · Iniciado = 1 pt</p>
+        </div>
+
+        <div class="section calc">
+            <h3 class="section-header">3. Calculadora de nota orientativa</h3>
+            <table>
+                <thead><tr><th>Criterio</th><th>Nivel alcanzado</th></tr></thead>
+                <tbody>
+                    <tr><td>1. Funcionamiento</td><td><select data-c>
+                        <option value="">—</option><option value="10">Excelente (10)</option><option value="7">Avanzado (7)</option><option value="4">Adecuado (4)</option><option value="1">Iniciado (1)</option>
+                    </select></td></tr>
+                    <tr><td>2. Canalizaciones</td><td><select data-c>
+                        <option value="">—</option><option value="10">Excelente (10)</option><option value="7">Avanzado (7)</option><option value="4">Adecuado (4)</option><option value="1">Iniciado (1)</option>
+                    </select></td></tr>
+                    <tr><td>3. Verificación</td><td><select data-c>
+                        <option value="">—</option><option value="10">Excelente (10)</option><option value="7">Avanzado (7)</option><option value="4">Adecuado (4)</option><option value="1">Iniciado (1)</option>
+                    </select></td></tr>
+                    <tr><td>4. Medidas eléctricas</td><td><select data-c>
+                        <option value="">—</option><option value="10">Excelente (10)</option><option value="7">Avanzado (7)</option><option value="4">Adecuado (4)</option><option value="1">Iniciado (1)</option>
+                    </select></td></tr>
+                </tbody>
+            </table>
+            <p>Nota orientativa: <span id="nota" class="nota">—</span></p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<script>
+document.querySelectorAll('select[data-c]').forEach(function(s){
+  s.addEventListener('change', function(){
+    var sel = document.querySelectorAll('select[data-c]'), suma = 0, n = 0;
+    sel.forEach(function(x){ if (x.value !== '') { suma += Number(x.value) * 0.25; n++; } });
+    document.getElementById('nota').textContent = n ? suma.toFixed(2).replace('.', ',') + ' / 10' + (n < sel.length ? ' (' + n + ' de ' + sel.length + ' criterios)' : '') : '—';
+  });
+});
+</script>
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
